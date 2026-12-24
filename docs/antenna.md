@@ -3,7 +3,7 @@
 
 ## 4 Basic Recommendedations (For Repeaters)
 
-#### Good Small: 18$
+#### Small Antenna: 18$
 [ALFA Network Omni](https://amzn.to/48OW9zD)
 
 #### Best Antenna Sub 100$: $50 
@@ -15,9 +15,6 @@
 ---
 
 ## Handheld Antenna Recommendedations
-
-### Heltec's SMA: 6$
-[For a decent, cheap antenna, handheld antenna, it works](https://heltec.org/project/sma-antenna/)
 
 ### Muzi Works: 13$
 [915mhz Whip, These are good but seem to have some varaition from each antenna.](https://amzn.to/44x42Hq)
